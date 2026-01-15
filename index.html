@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login - VSPAGY</title>
+
+        <!-- Bootstrap 5 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <script>
+    function validateMobile() {
+        const input = document.getElementById("mobileInput");
+        const error = document.getElementById("mobileError");
+
+        const mobile = input.value.trim();
+        const mobileRegex = /^[6-9]\d{9}$/;
+
+        if (!mobileRegex.test(mobile)) {
+            input.classList.add("error");
+            error.classList.remove("d-none");
+            return;
+        }
+
+        // Success state
+        input.classList.remove("error");
+        error.classList.add("d-none");
+
+        // Redirect after validation
+        window.location.href = "otp.html";
+    }
+</script>
+
+    <body>
+        <main class="login_container">
+            <div class="container-fluid ">
+                <div class="row ">
+
+                    <!-- LEFT SIDE -->
+                    <div class=" col-lg-7 col-xl-8 login_leftside">
+
+                        <div class="logo">
+                            <img src="assets/icons/vspgay-logo.svg" width="140"
+                                alt="logo">
+                        </div>
+                        <div class="login_banner_content">
+                            <h2>Advisor Referral Program</h2>
+                            <p class="subtitle">
+                                A program designed to empower you, your friends,
+                                and
+                                your family.
+                            </p>
+                        </div>
+
+                        <div class="features_container">
+                            <div class="feature_item">
+                                <img src="assets/icons/trending-up.svg"
+                                    alt="Grow">
+                                <span>Grow</span>
+                            </div>
+
+                            <span class="separator">|</span>
+
+                            <div class="feature_item">
+                                <img src="assets/icons/succeed.svg"
+                                    alt="Succeed">
+                                <span>Succeed</span>
+                            </div>
+
+                            <span class="separator">|</span>
+
+                            <div class="feature_item">
+                                <img src="assets/icons/empower.svg"
+                                    alt="Empower">
+                                <span>Empower</span>
+                            </div>
+                        </div>
+                        <!-- Absolute img  -->
+                        <div class="together-img">
+                            <img src="assets/images/together.png" alt
+                                class="img-fluid">
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class= " col-lg-5 col-xl-4 login_rightside">
+                        <div class="login_box">
+                            <h4>Login</h4>
+                            <p>Welcome back mate!</p>
+
+                            <label class="form-label custom_label">Your Mobile
+                                Number</label>
+
+                            <input
+                                type="text"
+                                class="form-control custom_input"
+                                id="mobileInput"
+                                placeholder="+91 9999999999">
+
+                            <!-- Error Message -->
+                            <small class="error_text d-none" id="mobileError">
+                                Please enter a valid 10-digit mobile number
+                            </small>
+
+                            <button class="custom_button mt-3"
+                                onclick="validateMobile()">
+                                Send OTP
+                            </button>
+
+                        </div>
+
+                        <p class="rights_note">All rights reserved 2025</p>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+
+        <!-- Bootstrap JS -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

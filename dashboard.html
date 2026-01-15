@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login - VSPAGY</title>
+
+        <!-- Bootstrap 5 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+
+    <body>
+        <main class="dashboard_main">
+
+            <header class="header_main">
+                <div class="container">
+                    <nav class="nav_main">
+                        <div class="logo">
+                            <img src="assets/icons/vspgay-logo.svg" width="140"
+                                alt>
+                        </div>
+                        <div class="profile">
+                            <div class="profile_icon">
+                                <p>R</p>
+                            </div>
+                            <div class="profile_details">
+                                <p class="profile_name">Rajesh Chakraborty</p>
+                                <p class="profile_logout">
+                                    <a href="index.html">
+                                        <span>
+                                            <img src="assets/icons/log-out.svg"
+                                                alt>
+                                        </span>
+                                        Logout
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </header>
+            <!-- Advisor Summary Dashboard -->
+            <section class="dashboard_container">
+                <div class="container">
+
+                    <h4>Advisor Summary Dashboard</h4>
+
+                    <div class="row g-4">
+
+                        <!-- Total Advisors -->
+                        <div class=" col-md-6 col-lg-4 col-xl-3">
+                            <div
+                                class="advisor_summary_box d-flex justify-content-between align-items-center">
+                                <div class="summary_count_box">
+                                    <p class="summary_detail">Total Advisors</p>
+                                    <p class="summary_count">50</p>
+                                </div>
+                                <div class="summary_icon_box bg-danger">
+                                    <img src="assets/icons/single-advisor.svg"
+                                        class="summary_icon img-fluid" alt>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Participating Advisors -->
+                        <div class=" col-md-6 col-lg-4 col-xl-3">
+                            <div
+                                class="advisor_summary_box d-flex justify-content-between align-items-center">
+                                <div class="summary_count_box">
+                                    <p class="summary_detail">Participating
+                                        Advisors</p>
+                                    <p class="summary_count">25</p>
+                                </div>
+                                <div class="summary_icon_box bg-warning">
+                                    <img src="assets/icons/group-advisor.svg"
+                                        class="summary_icon img-fluid" alt>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Total Referrals -->
+                        <div class=" col-md-6 col-lg-4 col-xl-3">
+                            <div
+                                class="advisor_summary_box d-flex justify-content-between align-items-center">
+                                <div class="summary_count_box">
+                                    <p class="summary_detail">Total
+                                        Referrals</p>
+                                    <p class="summary_count">982</p>
+                                </div>
+                                <div class="summary_icon_box bg-accent">
+                                    <img src="assets/icons/referral.svg"
+                                        class="summary_icon img-fluid" alt>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Details Captured -->
+                        <div class=" col-md-6 col-lg-4 col-xl-3">
+                            <div
+                                class="advisor_summary_box d-flex justify-content-between align-items-center">
+                                <div class="summary_count_box">
+                                    <p class="summary_detail">Contact Details
+                                        Captured</p>
+                                    <p class="summary_count">420</p>
+                                </div>
+                                <div class="summary_icon_box bg-success">
+                                    <img src="assets/icons/contact-capture.svg"
+                                        class="summary_icon img-fluid" alt>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- Advisor - Referral  Summary -->
+            <section class="dashboard_container">
+                <div class="container">
+                    <div class="dashboard_container_header">
+                        <h4>Advisor - Referral Summary</h4>
+
+                        <div class="container_selects">
+
+                            <!-- Dropdown -->
+                            <div class="custom_select">
+                                <select>
+                                    <option selected>Descending</option>
+                                    <option>Ascending</option>
+                                </select>
+                            </div>
+
+                            <!-- Search -->
+                            <div class="custom_search">
+                                <input type="text"
+                                    placeholder="Search advisor...">
+                                <span class="search_icon">
+                                    <img src="assets/icons/search-icon.svg" alt>
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="reffral_box_container">
+                        <div class="row g-3">
+
+                            <!-- 1 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Rishi Kumar Yadav</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 55 | Completed 13</p>
+                                    </div>
+                                    <a href="advisor.html">
+                                        <div class="reffral_card_share">
+                                            <img
+                                                src="assets/icons/arrow-up-right.svg"
+                                                alt>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- 2 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Aarav Kumar</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 21 | Completed 2</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Priya Sharma</p>
+                                        <div
+                                            class="reffral_status bg-sucess"><p>Done</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 11 | Completed 11</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 4 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Arjun Reddy</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 44 | Completed 31</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 5 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Vivaan Patel</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 71 | Completed 0</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 6 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Rohit Verma</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 8 | Completed 8</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 7 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Meera Desai</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 3 | Completed 2</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 8 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Neha Shubhrani Singh</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 55 | Completed 37</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 9 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Kunal Nair</p>
+                                        <div
+                                            class="reffral_status bg-sucess"><p>Done</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 17 | Completed 17</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 10 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Ayesha Khan</p>
+                                        <div
+                                            class="reffral_status bg-sucess"><p>Done</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 8 | Completed 8</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 11 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Ishaan Joshi</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 35 | Completed 14</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 12 -->
+                            <div class="col-md-6 col-lg-4 col-xl-3">
+                                <div class="reffral_container">
+                                    <div class="reffral_card_title">
+                                        <p>Gagandeep Singh Sarao</p>
+                                        <div
+                                            class="reffral_status bg-pending"><p>Pending</p></div>
+                                    </div>
+                                    <div class="reffral_card_subtitle">
+                                        <p>Referral 3 | Completed 10</p>
+                                    </div>
+                                    <div class="reffral_card_share">
+                                        <img
+                                            src="assets/icons/arrow-up-right.svg"
+                                            alt>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Bootstrap JS -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
